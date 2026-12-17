@@ -2,7 +2,20 @@
 <rect width="840" height="330" rx="14" fill="#0b1117"/>
 <rect x="10" y="10" width="395" height="310" rx="12" fill="none" stroke="#e6edf3" stroke-width="1.5"/>
 <text x="28" y="40" font-size="13" fill="#2de2b0">Language radar</text>
-
+<polygon points="207.0,150.0 226.1,183.0 187.9,183.0" fill="none" stroke="#1c2733" stroke-width="1"/>
+<polygon points="207.0,128.0 245.1,194.0 168.9,194.0" fill="none" stroke="#1c2733" stroke-width="1"/>
+<polygon points="207.0,106.0 264.2,205.0 149.8,205.0" fill="none" stroke="#1c2733" stroke-width="1"/>
+<polygon points="207.0,84.0 283.2,216.0 130.8,216.0" fill="none" stroke="#1c2733" stroke-width="1"/>
+<line x1="207" y1="172" x2="207.0" y2="84.0" stroke="#1c2733"/>
+<line x1="207" y1="172" x2="283.2" y2="216.0" stroke="#1c2733"/>
+<line x1="207" y1="172" x2="130.8" y2="216.0" stroke="#1c2733"/>
+<polygon points="207.0,84.0 244.4,193.6 207.0,172.0" fill="#2de2b0" fill-opacity="0.25" stroke="#2de2b0" stroke-width="2"/>
+<circle cx="207.0" cy="84.0" r="3.5" fill="#2de2b0"/>
+<circle cx="244.4" cy="193.6" r="3.5" fill="#2de2b0"/>
+<circle cx="207.0" cy="172.0" r="3.5" fill="#2de2b0"/>
+<text x="207.0" y="70.0" text-anchor="middle" font-size="12" fill="#e6edf3">TypeScript</text>
+<text x="298.8" y="229.0" text-anchor="start" font-size="12" fill="#e6edf3">Python</text>
+<text x="115.2" y="229.0" text-anchor="end" font-size="12" fill="#e6edf3">HTML</text>
 <text x="28" y="305" font-size="10" fill="#8b98a5">Share of code per language, square-root scale</text>
 <rect x="425" y="10" width="405" height="310" rx="12" fill="none" stroke="#e6edf3" stroke-width="1.5"/>
 <text x="445" y="40" font-size="13" fill="#2de2b0">Top languages</text>
