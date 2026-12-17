@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 90" width="840" height="90" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+<rect width="840" height="90" rx="14" fill="#0b1117"/>
+<rect x="10" y="8" width="820" height="74" rx="12" fill="none" stroke="#e6edf3" stroke-width="1.5"/>
+<text x="30" y="34" font-size="11" fill="#e6edf3">Repositories</text>
+<text x="30" y="64" font-size="26" fill="#2de2b0">4</text>
+<line x1="215.0" y1="22" x2="215.0" y2="68" stroke="#1c2733"/>
+<text x="235" y="34" font-size="11" fill="#e6edf3">Commits in the last year</text>
+<text x="235" y="64" font-size="26" fill="#2de2b0">5</text>
+<line x1="420.0" y1="22" x2="420.0" y2="68" stroke="#1c2733"/>
+<text x="440" y="34" font-size="11" fill="#e6edf3">Pull requests</text>
+<text x="440" y="64" font-size="26" fill="#2de2b0">1</text>
+<line x1="625.0" y1="22" x2="625.0" y2="68" stroke="#1c2733"/>
+<text x="645" y="34" font-size="11" fill="#e6edf3">Stars received</text>
+<text x="645" y="64" font-size="26" fill="#2de2b0">0</text>
+</svg>
