@@ -92,9 +92,12 @@ def top_langs(langs, n=4):
 
 
 def radar(cx, cy, R, langs):
+    # a radar needs at least 3 axes, so pad with 0% axes if you have fewer languages
+    langs = list(langs)
+    pad = [x for x in ("HTML", "CSS", "JavaScript", "Python", "Java") if x not in [l[0] for l in langs]]
+    while len(langs) < 3:
+        langs.append((pad.pop(0), 0.0, ACCENT))
     n = len(langs)
-    if n < 3:  # a radar needs at least 3 axes
-        return ""
     mx = max(p for _, p, _ in langs)
     ang = [-math.pi / 2 + 2 * math.pi * i / n for i in range(n)]
     parts = []
