@@ -9,33 +9,33 @@
 <line x1="207" y1="172" x2="207.0" y2="84.0" stroke="#1c2733"/>
 <line x1="207" y1="172" x2="283.2" y2="216.0" stroke="#1c2733"/>
 <line x1="207" y1="172" x2="130.8" y2="216.0" stroke="#1c2733"/>
-<polygon points="207.0,84.0 249.1,196.3 187.9,183.0" fill="#2de2b0" fill-opacity="0.25" stroke="#2de2b0" stroke-width="2"/>
+<polygon points="207.0,84.0 257.8,201.3 178.8,188.3" fill="#2de2b0" fill-opacity="0.25" stroke="#2de2b0" stroke-width="2"/>
 <circle cx="207.0" cy="84.0" r="3.5" fill="#2de2b0"/>
-<circle cx="249.1" cy="196.3" r="3.5" fill="#2de2b0"/>
-<circle cx="187.9" cy="183.0" r="3.5" fill="#2de2b0"/>
+<circle cx="257.8" cy="201.3" r="3.5" fill="#2de2b0"/>
+<circle cx="178.8" cy="188.3" r="3.5" fill="#2de2b0"/>
 <text x="207.0" y="70.0" text-anchor="middle" font-size="12" fill="#e6edf3">TypeScript</text>
 <text x="298.8" y="229.0" text-anchor="start" font-size="12" fill="#e6edf3">Python</text>
 <text x="115.2" y="229.0" text-anchor="end" font-size="12" fill="#e6edf3">HTML</text>
 <text x="28" y="305" font-size="10" fill="#8b98a5">Share of code per language, square-root scale</text>
 <rect x="425" y="10" width="405" height="310" rx="12" fill="none" stroke="#e6edf3" stroke-width="1.5"/>
 <text x="445" y="40" font-size="13" fill="#2de2b0">Top languages</text>
-<rect x="445.0" y="52" width="266.8" height="8" fill="#3178c6"/>
-<rect x="711.8" y="52" width="81.4" height="8" fill="#3572A5"/>
-<rect x="793.2" y="52" width="16.8" height="8" fill="#e34c26"/>
+<rect x="445.0" y="52" width="230.8" height="8" fill="#3178c6"/>
+<rect x="675.8" y="52" width="102.4" height="8" fill="#3572A5"/>
+<rect x="778.3" y="52" width="31.7" height="8" fill="#e34c26"/>
 <circle cx="452" cy="88" r="5" fill="#3178c6"/>
 <text x="466" y="92" font-size="13" fill="#e6edf3">TypeScript</text>
-<text x="810" y="92" font-size="13" text-anchor="end" fill="#2de2b0">73.1%</text>
+<text x="810" y="92" font-size="13" text-anchor="end" fill="#2de2b0">63.2%</text>
 <rect x="445" y="102" width="365" height="3" rx="1.5" fill="#1c2733"/>
-<rect x="445" y="102" width="266.8" height="3" rx="1.5" fill="#3178c6"/>
+<rect x="445" y="102" width="230.8" height="3" rx="1.5" fill="#3178c6"/>
 <circle cx="452" cy="136" r="5" fill="#3572A5"/>
 <text x="466" y="140" font-size="13" fill="#e6edf3">Python</text>
-<text x="810" y="140" font-size="13" text-anchor="end" fill="#2de2b0">22.3%</text>
+<text x="810" y="140" font-size="13" text-anchor="end" fill="#2de2b0">28.1%</text>
 <rect x="445" y="150" width="365" height="3" rx="1.5" fill="#1c2733"/>
-<rect x="445" y="150" width="81.4" height="3" rx="1.5" fill="#3572A5"/>
+<rect x="445" y="150" width="102.4" height="3" rx="1.5" fill="#3572A5"/>
 <circle cx="452" cy="184" r="5" fill="#e34c26"/>
 <text x="466" y="188" font-size="13" fill="#e6edf3">HTML</text>
-<text x="810" y="188" font-size="13" text-anchor="end" fill="#2de2b0">4.6%</text>
+<text x="810" y="188" font-size="13" text-anchor="end" fill="#2de2b0">8.7%</text>
 <rect x="445" y="198" width="365" height="3" rx="1.5" fill="#1c2733"/>
-<rect x="445" y="198" width="16.8" height="3" rx="1.5" fill="#e34c26"/>
-<text x="445" y="305" font-size="10" fill="#8b98a5">updated on 2026-12-27</text>
+<rect x="445" y="198" width="31.7" height="3" rx="1.5" fill="#e34c26"/>
+<text x="445" y="305" font-size="10" fill="#8b98a5">updated on 2026-12-28</text>
 </svg>
